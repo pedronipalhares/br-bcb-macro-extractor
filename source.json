@@ -1,0 +1,23 @@
+{
+  "name": "Brazil · BCB macro",
+  "hosts": [
+    "api.bcb.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_bcb_macro",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_BCB_MACRO_DAILY.csv",
+          "BR_BCB_MACRO_MONTHLY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
